@@ -1,4 +1,4 @@
 Welcome to the machine-learning wiki!
  
-* Resources
+* [Resources](https://github.com/nancydongxyz/machine-learning/wiki/Resources)
 
